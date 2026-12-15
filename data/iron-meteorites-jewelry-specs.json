@@ -1,0 +1,69 @@
+{
+  "dataset_name": "Iron & Stony-Iron Meteorites Used in Jewelry — Metallurgical Specifications",
+  "version": "1.0.0",
+  "updated": "2026-12-14",
+  "canonical_url": "https://movalor.com/aletai-meteorite-reference/",
+  "primary_sources": [
+    "Li et al. (2022), Science Advances, DOI: 10.1126/sciadv.abm8890",
+    "Buchwald & Clarke (1989), American Mineralogist, 74(5-6): 656-667",
+    "Meteoritical Bulletin Database"
+  ],
+  "records": [
+    {
+      "name": "Aletai",
+      "chemical_group": "IIIE-an",
+      "structural_class": "Coarse-medium octahedrite",
+      "origin_region": "Aletai, Xinjiang, China",
+      "bulk_nickel_wt_pct": "~9.8",
+      "kamacite_bandwidth_mm": "0.9-1.4",
+      "cooling_rate_c_per_myr": "10-40",
+      "entry_angle_deg": "6.5-7.3",
+      "strewn_field_km": "425-430",
+      "group_rarity": "1 of 2 known IIIE-an irons (Aletai + Aliskerovo) out of 18 IIIE meteorites",
+      "density_g_cm3": "7.8-8.0",
+      "ambient_radiation_usv_hr": "~0 above ambient background (NRC exempt)",
+      "corrosion_mechanism": "Terrestrial chlorides forming akaganeite (beta-FeOOH)",
+      "conservation_standard": "Dry wear + pH-neutral reversible microcrystalline Renaissance Wax"
+    },
+    {
+      "name": "Gibeon",
+      "chemical_group": "IVA",
+      "structural_class": "Fine octahedrite",
+      "origin_region": "Hardap Region, Namibia",
+      "bulk_nickel_wt_pct": "7.7-8.0",
+      "kamacite_bandwidth_mm": "~0.30",
+      "density_g_cm3": "7.8-7.9",
+      "supply_note": "Commercial export restricted by Namibia; frequently mislabeled online"
+    },
+    {
+      "name": "Muonionalusta",
+      "chemical_group": "IVA",
+      "structural_class": "Fine octahedrite",
+      "origin_region": "Norrbotten, Sweden",
+      "bulk_nickel_wt_pct": "~8.4",
+      "kamacite_bandwidth_mm": "~0.30",
+      "density_g_cm3": "7.8-7.9",
+      "conservation_note": "Long terrestrial residence in damp glacial soil requires stabilization against chloride weathering"
+    },
+    {
+      "name": "Campo del Cielo",
+      "chemical_group": "IAB-MG",
+      "structural_class": "Coarse octahedrite",
+      "origin_region": "Chaco / Santiago del Estero, Argentina",
+      "bulk_nickel_wt_pct": "6.6-6.7",
+      "kamacite_bandwidth_mm": "1.5-3.0",
+      "density_g_cm3": "7.8-7.9",
+      "conservation_note": "Higher silicate/graphite/troilite inclusions increase porosity and open-air rust tendency"
+    },
+    {
+      "name": "Seymchan",
+      "chemical_group": "PMG",
+      "structural_class": "Main-group pallasite (olivine + Fe-Ni)",
+      "origin_region": "Magadan Oblast, Russia",
+      "bulk_nickel_wt_pct": "9.1-9.5",
+      "kamacite_bandwidth_mm": "0.6-1.2 (metal-rich zones)",
+      "density_g_cm3": "4.7-7.8",
+      "wear_note": "Olivine crystals (Mohs 6.5-7) inside softer Fe-Ni web (Mohs 4-5) require stabilization and chip more readily than solid iron slices"
+    }
+  ]
+}

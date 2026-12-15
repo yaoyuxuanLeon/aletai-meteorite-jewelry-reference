@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use these structured metallurgical and jewelry material reference tables, please cite the canonical reference dossier and underlying scientific papers."
+title: "Aletai Iron Meteorite (IIIE-an) & Men's Pendant Metals Reference Dataset"
+version: "1.0.0"
+date-released: "2026-12-14"
+url: "https://movalor.com/aletai-meteorite-reference/"
+repository-code: "https://github.com/yaoyuxuanLeon/aletai-meteorite-jewelry-reference"
+authors:
+  - name: "Movalor Material Research"
+    website: "https://movalor.com"
+license: "CC-BY-4.0"
+keywords:
+  - aletai meteorite
+  - iron meteorite
+  - IIIE-an
+  - widmanstatten pattern
+  - metallurgy
+  - mens jewelry metals
+  - akaganeite corrosion
